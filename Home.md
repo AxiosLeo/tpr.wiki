@@ -1,7 +1,5 @@
 # TPR --- The framework for quickly developing cgi&cli applications
 
----
-
 ## Required
 
 - PHP >= 7.2
