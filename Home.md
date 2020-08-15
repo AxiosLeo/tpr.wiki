@@ -1,4 +1,6 @@
-# TPR --- The framework for quickly developing cgi&cli applications
+# TPR
+
+> The framework for quickly developing cgi&cli applications
 
 ## Required
 
@@ -32,4 +34,4 @@ composer require axios/tpr
 
 ## License
 
-The TPR framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+The TPR framework is open-sourced software licensed under the [Apache license Version 2.0](http://www.apache.org/licenses/LICENSE-2.0).
