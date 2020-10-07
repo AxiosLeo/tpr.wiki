@@ -46,4 +46,4 @@ App::default()
 - response_config
   - default : `[]` empty array
   - the global configuration of response.
-  - see detail on [\tpr\models\ResponseModel](https://github.com/AxiosCros/tpr/blob/master/src/models/ResponseModel.php).
+  - see detail in [\tpr\models\ResponseModel](https://github.com/AxiosCros/tpr/blob/master/src/models/ResponseModel.php).
