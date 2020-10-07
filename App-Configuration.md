@@ -1,5 +1,13 @@
 > see detail from [AppModel](https://github.com/AxiosCros/tpr/blob/master/src/models/AppModel.php)
 
+## Run application on debug mode
+
+> will cache config&routes data on the debug mode.
+
+```php
+\tpr\App::debugMode(true);
+```
+
 ## Set configuration of application
 
 ```php

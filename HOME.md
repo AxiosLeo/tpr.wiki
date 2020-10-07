@@ -19,7 +19,8 @@ composer require axios/tpr
 
 - [Quick Start](Quickly-Start)
 - [App Configuration](App-Configuration)
-- [Env&Config](Env&Config)
+- [Env](Env)
+- [Config](Config)
 - [Path of Application](Path-of-Application)
 - [App Server Handler](App-Server-Handler)
 - [Container](Container)
