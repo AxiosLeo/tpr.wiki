@@ -1,4 +1,4 @@
-> [see detail from code](https://github.com/AxiosCros/tpr/blob/master/src/Controller.php)
+> see detail from [\tpr\Controller](https://github.com/AxiosCros/tpr/blob/master/src/Controller.php)
 
 ## Usage
 

@@ -1,4 +1,4 @@
-> [see detail from code](https://github.com/AxiosCros/tpr/blob/master/src/Model.php)
+> see detail from [\tpr\Model](https://github.com/AxiosCros/tpr/blob/master/src/Model.php)
 
 ## Define
 

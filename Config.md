@@ -1,4 +1,4 @@
-> [see detail from code](https://github.com/AxiosCros/tpr/blob/master/src/Config.php)
+> see detail from [\tpr\Config](https://github.com/AxiosCros/tpr/blob/master/src/Config.php)
 
 ### Get configuration
 
