@@ -1,0 +1,72 @@
+> The core code of the TPR framework mostly uses container registration , you can change or replace any class object .
+
+## TPR system container
+
+- dispatch : [tpr\core\Dispatch](https://github.com/AxiosCros/tpr/blob/master/src/core/Dispatch.php)
+- config : [tpr\core\Config](https://github.com/AxiosCros/tpr/blob/master/src/core/Config.php)
+- request : [tpr\core\Request\RequestInterface](https://github.com/AxiosCros/tpr/blob/master/src/core/request/RequestInterface.php)
+- response : [tpr\core\Response](https://github.com/AxiosCros/tpr/blob/master/src/core/Response.php)
+- app : [tpr\server\ServerInterface](https://github.com/AxiosCros/tpr/blob/master/src/server/ServerInterface.php)
+- lang : [tpr\core\Lang](https://github.com/AxiosCros/tpr/blob/master/src/core/Lang.php)
+- validator : [Rakit\Validation\Validator](https://github.com/rakit/validation/blob/master/src/Validator.php)
+
+## Usage
+
+-  Bind
+
+```php
+use tpr\Container;
+
+// bind with class name
+Container::bind(string $name, string $class_name, ...$params);
+
+// bind with object
+Container::bindWithObj(string $name, object $object);
+
+// bind if container is not exist
+Container::bindNX(string $name, string $class_name, array $params = []);
+Container::bindNXWithObj(string $name, object $object);
+
+// Batch bind
+Container::import([
+    'container-name' => <ContainerClassName> // not bind if the container is already bind.
+])
+
+// as array
+$container = new tpr\Container;
+$container["<contaniner-name>"] = $class_name;
+$container["<contaniner-name>"] = $object;
+```
+
+- Get
+
+```php
+// use method
+Container::get(string $container_name);
+
+// as array
+$container = new tpr\Container;
+$container["<contaniner-name>"];
+```
+
+- Has
+
+```php
+// use method
+Container::has(string $container_name);
+
+// as array
+$container = new tpr\Container;
+isset($container["<contaniner-name>"]);
+```
+
+- Delete
+
+```php
+// use method
+Container::delete(string $container_name);
+
+// as array
+$container = new tpr\Container;
+unset($container["<contaniner-name>"]);
+```
