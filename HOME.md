@@ -30,7 +30,7 @@ composer require axios/tpr
 - [Response](Response)
 - [Views](Views)
 
-## Usage demo
+## Demo projects
 
 - Example of Simple Application : [github.com/AxiosCros/tpr-app](https://github.com/AxiosCros/tpr-app)
 - Example of CMS application : [github.com/AxiosCros/tpr-cms](https://github.com/AxiosCros/tpr-cms)
