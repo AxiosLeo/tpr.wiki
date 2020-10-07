@@ -17,9 +17,9 @@ composer require axios/tpr
 
 ## Document
 
-- [Quick Usage](en/Quick-Usage.md)
-- [Env&Config](Env&Config.md)
-- [Path of Application](Path-of-Application.md)
+- [Quick Usage](en/Quick-Usage)
+- [Env&Config](Env&Config)
+- [Path of Application](Path-of-Application)
 - App Server Handler
 - Container
 - Event
