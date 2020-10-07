@@ -1,5 +1,3 @@
-# Quick Usage
-
 ## Quickly create app
 
 ### clone from github repo

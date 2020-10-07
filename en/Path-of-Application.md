@@ -1,5 +1,3 @@
-# Path of Application
-
 ## Directory structure of the application
 
 ```text
