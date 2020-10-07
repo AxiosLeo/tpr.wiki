@@ -1,1 +1,34 @@
 # TPR Framework Document
+
+> The framework for quickly developing cgi&cli applications
+
+[![Travis Build Status](https://travis-ci.com/AxiosCros/tpr.svg?branch=master&status=unknown)](https://travis-ci.com/AxiosCros/tpr)
+
+
+## Required
+
+- PHP >= 7.4
+
+## Install
+
+```bash
+composer require axios/tpr
+```
+
+## Document
+
+- [Quick Usage](en/quick-usage.md)
+- [Env&Config](env-config.md)
+- [Path of Application](app-path.md)
+- App Server Handler
+- Container
+- Event
+- Controller
+- Model
+- Request
+- Response
+- Views
+
+## License
+
+The TPR framework is open-sourced software licensed under the [Apache license Version 2.0](http://www.apache.org/licenses/LICENSE-2.0).
