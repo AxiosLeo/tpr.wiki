@@ -1,5 +1,5 @@
 # Overview
-### [Quick Start](Quick-Start)
+### [Quickly Start](Quickly-Start)
 ### [App Configuration](App-Configuration)
 ### [Env](Env)
 ### [Config](Config)
