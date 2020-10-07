@@ -10,15 +10,15 @@
 
 > `$relative_path` is the path relative to the root path of the project.
 
-default env file is `.env`
+> for example : \tpr\Env::load('.env.production'); // will load `{project_root}/.env_production` file
 
-### Get env with default value
+### Get env data
 
-> from environment variables if not configured in an env file.
-
+> will get from environment variables if not configured in any env files.
 ```php
 \tpr\Env::get($key = null, $default = null);
 ```
+> returns the default value if it is not configured in either the environment variable or ant env file.
 
 ### Configuration
 
