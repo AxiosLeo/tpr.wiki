@@ -1,4 +1,4 @@
-## Quickly create app
+## Quickly initialize application
 
 ### Clone from github repo
 
@@ -33,7 +33,7 @@ start by follow command
 php -S localhost:8088 -t public/
 ```
 
-### Use php-fpm with nginx
+### Use nginx web server with php-fpm
 
 ```text
 server {
@@ -59,8 +59,3 @@ server {
         }
 }
 ```
-
-## Usage demo
-
-- Example of Simple Application : [github.com/AxiosCros/tpr-app](https://github.com/AxiosCros/tpr-app)
-- Example of CMS application : [github.com/AxiosCros/tpr-cms](https://github.com/AxiosCros/tpr-cms)
