@@ -1,5 +1,3 @@
-## Config
-
 > [see detail from code](https://github.com/AxiosCros/tpr/blob/master/src/Config.php)
 
 ### Get configuration
