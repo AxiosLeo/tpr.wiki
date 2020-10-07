@@ -18,7 +18,7 @@
 ```php
 \tpr\Env::get($key = null, $default = null);
 ```
-> returns the default value if it is not configured in either the environment variable or ant env file.
+> returns the default value if it is not configured in either the environment variable or any env file.
 
 ### Configuration
 
