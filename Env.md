@@ -24,7 +24,7 @@
 
 - configured on env file
 
-> The structure of the ini file is the same as the `.env` file
+> The structure of the `.env` file is the same as the ini file.
 
 ```ini
 [test]
@@ -36,7 +36,7 @@ $env = \tpr\Env::get("test.foo");
 // the $env is "bar"
 ```
 
-- configured on environmental variables
+- configured on environment variables
 
 ```bash
 export TEST_ENV_KEY_NAME="env value"
