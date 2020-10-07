@@ -17,7 +17,7 @@ composer require axios/tpr
 
 ## Document
 
-- [Quick Start](Quickly-Start)
+- [Quickly Start](Quickly-Start)
 - [App Configuration](App-Configuration)
 - [Env](Env)
 - [Config](Config)
