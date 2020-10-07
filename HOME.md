@@ -18,7 +18,7 @@ composer require axios/tpr
 ## Document
 
 - [Quick Usage](Quickly-Usage)
-- [App Configuration](App-Configuration.md)
+- [App Configuration](App-Configuration)
 - [Env&Config](Env&Config)
 - [Path of Application](Path-of-Application)
 - [App Server Handler](App-Server-Handler)
