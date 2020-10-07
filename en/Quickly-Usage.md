@@ -1,6 +1,6 @@
 ## Quickly create app
 
-### clone from github repo
+### Clone from github repo
 
 ```bash
 # download from github
@@ -13,7 +13,7 @@ cd tpr-app/ && composer install
 php tpr 
 ```
 
-### create project by `tpr-cli` command
+### Create project by `tpr-cli` command
 
 ```bash
 composer global require axios/tpr
@@ -24,7 +24,7 @@ tpr-cli create <app-name>
 
 ## Start web server
 
-### use php built-in web server
+### Use php built-in web server
 
 > This web server is designed to aid application development. Not recommended for use in the production environment.
 
@@ -33,7 +33,7 @@ start by follow command
 php -S localhost:8088 -t public/
 ```
 
-### use php-fpm with nginx
+### Use php-fpm with nginx
 
 ```text
 server {

@@ -1,0 +1,49 @@
+> see detail from [AppModel](https://github.com/AxiosCros/tpr/blob/master/src/models/AppModel.php)
+
+## Set configuration of application
+
+```php
+App::default()
+    ->config([
+        'namespace' => 'app'
+    ]);
+```
+
+## Supported options
+
+- name
+  - default : `'app'`
+  - the name of application.
+- namespace
+  - default : `'App'`
+  - the base namespace of application.
+- lang
+  - default : `'zh-cn'`
+  - the name of default language set.
+- cache_time
+  - default : `60`
+  - global cache time for config&route data.
+- default_content_type_cgi
+  - default : `'html'`
+  - default content-type on cgi mode.
+- default_content_type_ajax
+  - default : `'json'`
+  - default content-type on api request.
+- default_content_type_cli
+  - default : `'text'`
+  - default output format of data on cli mode.
+- remove_headers
+  - default : `[]` empty array
+  - remove some header before send response.
+- force_route
+  - default : `false`
+  - forces use routes for dispatch request.
+- controller_rule
+  - default : `'{app_namespace}\\{module}\\controller\\{controller}'`
+- server_options
+  - default : `[]` empty array
+  - the configuration of custom server handler.
+- response_config
+  - default : `[]` empty array
+  - the global configuration of response.
+  - see detail on [\tpr\models\ResponseModel](https://github.com/AxiosCros/tpr/blob/master/src/models/ResponseModel.php).

@@ -4,7 +4,7 @@
 
 > Load the `.env` file in the project's root directory at application startup. Other custom env files are loaded by the `\tpr\Env::load` method.
 
-### load env data
+### Load env data
 
 ```php
 \tpr\Env::load($relative_path);
@@ -14,7 +14,7 @@
 
 default env file is `.env`
 
-### get env with default value
+### Get env with default value
 
 > from environment variables if not configured in an env file.
 
@@ -22,7 +22,7 @@ default env file is `.env`
 \tpr\Env::get($key = null, $default = null);
 ```
 
-### configuration
+### Configuration
 
 - configured on env file
 
@@ -55,19 +55,19 @@ $env = \tpr\Env::get("test.env.key.name");
 
 > [see detail from code](https://github.com/AxiosCros/tpr/blob/master/src/Config.php)
 
-### get configuration
+### Get configuration
 
 ```php
 \tpr\Config::get($name = null, $default = null);
 ```
 
-### set configuration
+### Set configuration
 
 ```php
 \tpr\Config::set($name, $value);
 ```
 
-### load config file
+### Load config file
 
 > supported file extensions : ['yaml', 'yml', 'json', 'ini', 'php', 'xml']
 
@@ -75,7 +75,7 @@ $env = \tpr\Env::get("test.env.key.name");
 \tpr\Config::load($config_dir_path);
 ```
 
-### load single config file
+### Load single config file
 
 ```php
 \tpr\Config::loadFile($config_file_path);
