@@ -1,4 +1,4 @@
-# TPR Framework document for development
+# TPR framework development documentation
 
 > The PHP framework, design for quickly developing CGI&CLI applications.
 
