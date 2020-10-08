@@ -38,7 +38,7 @@ Container::bindNXWithObj(string $name, object $object);
 
 // Batch bind
 Container::import([
-    'container-name' => <ContainerClassName> // not bind if the container is already bind.
+    'container-name' => <ContainerClassName> // bind if container is not exist.
 ])
 
 // as array
