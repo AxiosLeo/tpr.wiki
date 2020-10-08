@@ -20,7 +20,7 @@ class Index extends Controller
 - Custom the path of HTML template file
 
 ```php
-$this->fetch('a:b:c'); // the path of template view file is `views/a/b/c.html`
+$this->fetch('a:b:c'); // the path of template view file is `Path::views()/a/b/c.html`
 ```
 
 - Assign arguments

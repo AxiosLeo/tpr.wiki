@@ -27,3 +27,31 @@ Path::configurate([
 
 App::default()->run();
 ```
+
+## Get paths
+
+```php
+use tpr\Path;
+
+Path::framework();
+Path::root();
+Path::app();
+Path::command();
+Path::config();
+Path::runtime();
+Path::cache();
+Path::vendor();
+Path::index();  // public/
+Path::views();
+Path::langs();
+```
+
+## Helper methods
+
+- join
+
+```php
+Path::join('/a/', 'b/c');              // /a/b/c
+Path::join('/a/', './', 'b/c', '../'); // /a/b
+Path::join('a/', 'b/c', 'd.php');      // a/b/c/d.php
+```
