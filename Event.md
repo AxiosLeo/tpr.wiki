@@ -57,7 +57,7 @@ $data = 'some data';
 \tpr\Event::size(string $event_name);
 ```
 
-## Delete event with event_name
+## Delete event with event name
 
 ```php
 \tpr\Event::delete(string $event_name);
