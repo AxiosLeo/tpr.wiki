@@ -1,4 +1,4 @@
-> See the details of [\tpr\core\request\RequestInterface](https://github.com/AxiosCros/tpr/blob/master/src/core/request/RequestInterface.php)
+> Get details from the [\tpr\core\request\RequestInterface](https://github.com/AxiosCros/tpr/blob/master/src/core/request/RequestInterface.php) code.
 
 ## Usage
 

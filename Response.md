@@ -1,4 +1,4 @@
-> See the details of [\tpr\core\Response](https://github.com/AxiosCros/tpr/blob/master/src/core/Response.php)
+> Get details from the [\tpr\core\Response](https://github.com/AxiosCros/tpr/blob/master/src/core/Response.php) code.
 
 ## Usage
 

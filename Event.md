@@ -1,4 +1,4 @@
-> See the details of [\tpr\Event](https://github.com/AxiosCros/tpr/blob/master/src/Event.php)
+> Get details from the [\tpr\Event](https://github.com/AxiosCros/tpr/blob/master/src/Event.php) code.
 
 ## Register
 
