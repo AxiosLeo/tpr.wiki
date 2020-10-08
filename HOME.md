@@ -1,6 +1,6 @@
 # TPR Framework document for development
 
-> The PHP framework, design for quickly developing cgi&cli applications.
+> The PHP framework, design for quickly developing CGI&CLI applications.
 
 [![Travis Build Status](https://travis-ci.com/AxiosCros/tpr.svg?branch=master&status=unknown)](https://travis-ci.com/AxiosCros/tpr)
 
