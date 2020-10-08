@@ -24,7 +24,7 @@
 
 - configured on env file
 
-> The structure of the `.env` file is the same as the ini file.
+> The structure of the `.env` file is the same as the `ini` file.
 
 ```ini
 [test]
