@@ -1,6 +1,6 @@
 > Get details from the [\tpr\Model](https://github.com/AxiosCros/tpr/blob/master/src/Model.php) code.
 
-## Define
+## Demo
 
 > Provide inheritance to model subclasses
 
