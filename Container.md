@@ -3,21 +3,21 @@
 ## TPR system container
 
 - `Container::dispatch()`
-  - [tpr\core\Dispatch](https://github.com/AxiosCros/tpr/blob/master/src/core/Dispatch.php)
+  - return type : [tpr\core\Dispatch](https://github.com/AxiosCros/tpr/blob/master/src/core/Dispatch.php)
 - `Container::config()`
-  - [tpr\core\Config](https://github.com/AxiosCros/tpr/blob/master/src/core/Config.php)
+  - return type : [tpr\core\Config](https://github.com/AxiosCros/tpr/blob/master/src/core/Config.php)
 - `Container::request()`
-  - [tpr\core\Request\RequestInterface](https://github.com/AxiosCros/tpr/blob/master/src/core/request/RequestInterface.php)
+  - return type : [tpr\core\Request\RequestInterface](https://github.com/AxiosCros/tpr/blob/master/src/core/request/RequestInterface.php)
 - `Container::response()`
-  - [tpr\core\Response](https://github.com/AxiosCros/tpr/blob/master/src/core/Response.php)
+  - return type : [tpr\core\Response](https://github.com/AxiosCros/tpr/blob/master/src/core/Response.php)
 - `Container::app()`
-  - [tpr\server\ServerInterface](https://github.com/AxiosCros/tpr/blob/master/src/server/ServerInterface.php)
+  - return type : [tpr\server\ServerInterface](https://github.com/AxiosCros/tpr/blob/master/src/server/ServerInterface.php)
 - `Container::lang()`
-  - [tpr\core\Lang](https://github.com/AxiosCros/tpr/blob/master/src/core/Lang.php)
+  - return type : [tpr\core\Lang](https://github.com/AxiosCros/tpr/blob/master/src/core/Lang.php)
 - `Container::validator()`
-  - [Rakit\Validation\Validator](https://github.com/rakit/validation/blob/master/src/Validator.php)
+  - return type : [Rakit\Validation\Validator](https://github.com/rakit/validation/blob/master/src/Validator.php)
 - `Container::template()`
-  - [Twig\Environment](https://github.com/twigphp/Twig/blob/3.x/src/Environment.php)
+  - return type : [Twig\Environment](https://github.com/twigphp/Twig/blob/3.x/src/Environment.php)
 
 ## Usage
 
