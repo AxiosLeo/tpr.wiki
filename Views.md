@@ -23,6 +23,16 @@ class Index extends Controller
 $this->fetch('a:b:c'); // the path of template view file is `Path::views()/a/b/c.html`
 ```
 
+- Custom the extension of template file
+
+> by [configuration of application](App-Configuration)
+
+```php
+App::default()->config([
+  'template_file_ext' => 'twig'
+]);
+```
+
 - Assign arguments
 
 ```php
