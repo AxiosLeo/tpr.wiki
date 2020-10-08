@@ -1,4 +1,4 @@
-> see detail from [AppModel](https://github.com/AxiosCros/tpr/blob/master/src/models/AppModel.php)
+> See the details of [AppModel](https://github.com/AxiosCros/tpr/blob/master/src/models/AppModel.php)
 
 ## Run application on debug mode
 

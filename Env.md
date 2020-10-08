@@ -1,4 +1,4 @@
-> see detail from [\tpr\Env](https://github.com/AxiosCros/tpr/blob/master/src/Env.php)
+> See the details of [\tpr\Env](https://github.com/AxiosCros/tpr/blob/master/src/Env.php)
 
 > Load the `.env` file in the project's root directory at application startup. Other custom env files are loaded by the `\tpr\Env::load` method.
 
