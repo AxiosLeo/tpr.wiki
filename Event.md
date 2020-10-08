@@ -14,7 +14,7 @@
 \tpr\Event::registerWithObj(string $event_name, object $class, string $method);
 ```
 
-- register with closure method
+- register with Anonymous functions
 
 ```php
 \tpr\Event::on(string $event_name, function() {
