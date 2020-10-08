@@ -23,7 +23,7 @@ composer require axios/tpr-workerman
 \tpr\App::workerman()->run();
 ```
 
-## register some other custom server handler
+## register some other custom server handlers
 
 ```php
 use tpr\App;
