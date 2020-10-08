@@ -22,7 +22,7 @@
 });
 ```
 
-## trigger event
+## Trigger event
 
 - listen
 
@@ -51,19 +51,19 @@ $data = 'some data';
 \tpr\Event::get(string $event_name);
 ```
 
-## Events size
+## Get size of events
 
 ```php
 \tpr\Event::size(string $event_name);
 ```
 
-## Delete event
+## Delete event with event_name
 
 ```php
 \tpr\Event::delete(string $event_name);
 ```
 
-## Remove event from events list
+## Remove an item from the event list
 
 ```php
 \tpr\Event::remove(string $event_name, $index = 0);
