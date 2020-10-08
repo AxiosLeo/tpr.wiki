@@ -13,7 +13,7 @@ root/
 └─vendor/
 ```
 
-> You can modify the path to these directories with the `\tpr\Path::configurate()` method before the start of application.
+> You can modify these paths with the \tpr\Path::configate()` method before the application starts.
 
 for example
 
