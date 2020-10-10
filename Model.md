@@ -49,7 +49,7 @@ unserialize($model)
 // to array
 $model->toArray()
 
-// to JSON
+// to JSON string
 $model->toJson()
 
 // get properties list
@@ -64,4 +64,48 @@ isset($model["foo"])
 unset($model["foo"])
 $model["foo"] = "bar"
 $res = $model["foo"]
+```
+
+## What can it be used for?
+
+- Instance Model from data of database
+
+```php
+$row =  Db::name('table_name')->where('id', 1)->find();
+$model = new CustomModel();
+$model->unmarshall($row); // unmarshall from data
+```
+
+- Validate params of request
+
+```php
+namespace app\index\controller;
+
+use tpr\Controller;
+use tpr\Model;
+
+class ParamsModel extends Model {
+    public string $required_param = '';
+
+    protected array $_rules    = [
+        'required_param' => 'required'
+    ];
+    protected array $_messages = [
+        'foo:required' => 'required :attribute'
+    ];
+    protected array $_alias    = [];
+}
+
+class Index extends Controller
+{
+    public function index()
+    {
+        $model = new ParamsModel($this->request->params());
+        $validation = $model->validate();
+        if($validation->fails()){
+            // $this->error(int $code, string $message);
+            $this->error(404, $validation->errors()->firstOfAll());
+        }
+    }
+}
 ```
