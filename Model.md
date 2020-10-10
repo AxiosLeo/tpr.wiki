@@ -68,7 +68,7 @@ $res = $model["foo"]
 
 ## What can it be used for?
 
-- Instance Model from data of database
+- Instance Model from the database data
 
 ```php
 $row =  Db::name('table_name')->where('id', 1)->find();
