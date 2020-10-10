@@ -68,9 +68,10 @@ $res = $model["foo"]
 
 ## What can it be used for?
 
-- Instance Model from the database data
+- Instance `Model` from the database data
 
 ```php
+// use axios/tpr-db for example
 $row =  Db::name('table_name')->where('id', 1)->find();
 $model = new CustomModel();
 $model->unmarshall($row); // unmarshall from data
