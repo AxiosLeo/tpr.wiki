@@ -3,7 +3,7 @@
 ## Use default server handler
 
 ```php
-tpr\App::default();
+\tpr\App::default();
 ```
 
 ## Use workerman server handler
