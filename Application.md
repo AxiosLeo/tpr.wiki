@@ -28,8 +28,6 @@ composer require axios/tpr-workerman
 ## register some other custom server handlers
 
 ```php
-use tpr\App;
-
 \tpr\App::registerServer('custom-server-name', CustomServerHandlerClassName::class)
 ```
 
@@ -50,7 +48,7 @@ use tpr\App;
 ## Set configuration of application
 
 ```php
-App::default()
+\tpr\App::default()
     ->config([
         'namespace' => 'app'
     ]);
