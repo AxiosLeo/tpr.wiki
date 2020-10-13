@@ -7,8 +7,7 @@
 - add Configuration of Event
 
 ```php
-# Path : `{config}/events.php`
-
+# The path to the configuration file of `Event` is `Path::config()/events.php`
 return [
     'app_cgi_dispatch::\app\common\middleware\Handler::runAppCGIDispatch'
 ];
