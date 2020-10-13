@@ -27,10 +27,12 @@ class Handler {
         $middleware_class = Helper::renderString($class_rule, [
             'app_namespace' => App::drive()->getConfig()->namespace,
             'module'        => $module,
-            'controller'    => ucfirst($controller)
+            'controller'    => ucfirst($controller),
         ]);
 
-        call_user_func_array([$middleware_class, $action], []);
+        if (class_exists($middleware_class)) {
+            \call_user_func_array([$middleware_class, $action], []);
+        }
     }
 }
 ```
