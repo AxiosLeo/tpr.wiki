@@ -2,4 +2,36 @@
 >
 > required TPR >= 5.0.4
 
+# Example
 
+- add Configuration of Event
+
+```php
+# Path : `{config}/events.php`
+
+return [
+    'app_cgi_dispatch::\app\common\middleware\Handler::runAppCGIDispatch'
+];
+```
+
+- midlleware handler
+
+```php
+namespace app\common\middleware;
+
+use tpr\App;
+use tpr\library\Helper;
+
+class Handler {
+    runAppCGIDispatch($module, $controller, $action){
+        $class_rule       = '{app_namespace}\\{module}\\middleware\\{controller}';
+        $middleware_class = Helper::renderString($class_rule, [
+            'app_namespace' => App::drive()->getConfig()->namespace,
+            'module'        => $module,
+            'controller'    => ucfirst($controller)
+        ]);
+
+        call_user_func_array([$middleware_class, $action], []);
+    }
+}
+```
