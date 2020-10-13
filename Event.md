@@ -68,3 +68,42 @@ $data = 'some data';
 ```php
 \tpr\Event::remove(string $event_name, $index = 0);
 ```
+
+---
+
+## System Events
+
+### CGI
+
+|     event name      |                        params                        |  support version |
+| :-----------------: | :--------------------------------------------------: | ---------------: |
+|      app_begin      |                 (ServerHandler $app)                 |                  |
+|  app_cgi_dispatch   | (string $module, string $controller, string $action) | support on 5.0.4 |
+| app_response_before |                          ()                          |                  |
+| app_response_after  |                   (string $result)                   |                  |
+|       app_end       |                 (ServerHandler $app)                 |                  |
+
+### CLI
+
+|       event name       |        params        |
+| :--------------------: | :------------------: |
+|       app_begin        | (ServerHandler $app) |
+|    app_load_command    |          ()          |
+| app_run_command_before |          ()          |
+| app_run_command_after  |          ()          |
+|        app_end         | (ServerHandler $app) |
+
+### Special Event
+
+|     event name      |     params     |
+| :-----------------: | :------------: |
+|   lang_translate    | (string $word) |
+| filter_request_data | (array $data)  |
+
+### Usage
+
+```php
+\tpr\Event::on('app_end', function(ServerHandler $app){
+  // do something in here
+});
+```

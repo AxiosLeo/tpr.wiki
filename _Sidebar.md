@@ -4,6 +4,7 @@
 ### [Path](Path)
 ### [Env](Env)
 ### [Config](Config)
+### [Route](Route)
 ### [Container](Container)
 ### [Event](Event)
 ### [Controller](Controller)
@@ -11,3 +12,4 @@
 ### [Request](Request)
 ### [Response](Response)
 ### [Views](Views)
+### [Middleware](Middleware)
