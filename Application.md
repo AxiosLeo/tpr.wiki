@@ -56,39 +56,17 @@ composer require axios/tpr-workerman
 
 ## Supported options
 
-- name
-  - default : `'app'`
-  - the name of application.
-- namespace
-  - default : `'App'`
-  - the base namespace of application.
-- lang
-  - default : `'zh-cn'`
-  - the name of default language set.
-- cache_time
-  - default : `60`
-  - global cache time for config&route data.
-- default_content_type_cgi
-  - default : `'html'`
-  - default content-type on cgi mode.
-- default_content_type_ajax
-  - default : `'json'`
-  - default content-type on api request.
-- default_content_type_cli
-  - default : `'text'`
-  - default output format of data on cli mode.
-- remove_headers
-  - default : `[]` empty array
-  - remove some header before send response.
-- force_route
-  - default : `false`
-  - forces use routes for dispatch request.
-- controller_rule
-  - default : `'{app_namespace}\\{module}\\controller\\{controller}'`
-- server_options
-  - default : `[]` empty array
-  - the configuration of custom server handler.
-- response_config
-  - default : `[]` empty array
-  - the global configuration of response.
-  - see detail in [\tpr\models\ResponseModel](https://github.com/AxiosCros/tpr/blob/master/src/models/ResponseModel.php).
+|        option name        |                    intro                    |                         default                         |
+| :-----------------------: | :-----------------------------------------: | :-----------------------------------------------------: |
+|           name            |          the name of application.           |                         `'app'`                         |
+|         namespace         |     the base namespace of application.      |                         `'App'`                         |
+|           lang            |      the name of default language set.      |                        `'zh-cn'`                        |
+|        cache_time         |  global cache time for config&route data.   |                          `60`                           |
+| default_content_type_cgi  |      default content-type on cgi mode.      |                        `'html'`                         |
+| default_content_type_ajax |    default content-type on api request.     |                        `'json'`                         |
+| default_content_type_cli  | default output format of data on cli mode.  |                        `'text'`                         |
+|        force_route        |   forces use routes for dispatch request.   |                         `false`                         |
+|      controller_rule      | the spelling rule of controller namespace.  | `'{app_namespace}\\{module}\\controller\\{controller}'` |
+|      remove_headers       |   emove some header before send response.   |                    `[]` empty array                     |
+|      server_options       | the configuration of custom server handler. |                    `[]` empty array                     |
+|      response_config      |    the global configuration of response.    |                    `[]` empty array                     |
