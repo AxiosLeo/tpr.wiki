@@ -9,7 +9,8 @@
 ```php
 # The path to the configuration file of `Event` is `Path::config()/events.php`
 return [
-    'app_cgi_dispatch::\app\common\middleware\Handler::runAppCGIDispatch'
+    'app_cgi_dispatch::\app\common\middleware\Handler::runAppCGIDispatch', // middleware on single request
+    'app_begin::\app\common\middleware\Handler::runAppBegin',              // global middleware
 ];
 ```
 
@@ -21,7 +22,13 @@ namespace app\common\middleware;
 use tpr\App;
 use tpr\library\Helper;
 
-class Handler {
+class Handler
+{
+    public function runAppBegin(ServerInterface $app)
+    {
+        // global middleware
+    }
+
     runAppCGIDispatch($module, $controller, $action){
         $class_rule       = '{app_namespace}\\{module}\\middleware\\{controller}';
         $middleware_class = Helper::renderString($class_rule, [
