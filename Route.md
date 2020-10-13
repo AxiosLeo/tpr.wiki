@@ -1,6 +1,6 @@
 # Configuration
 
-> the path of config file is `Path::config()/routes.php`
+> The path to the configuration file of `Route` is `Path::config()/routes.php`.
 
 - path
   - the path info of request, must be start with '/'

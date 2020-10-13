@@ -1,5 +1,30 @@
 > Get details from the [\tpr\Event](https://github.com/AxiosCros/tpr/blob/master/src/Event.php) code.
 
+## Configuration
+
+> The path to the configuration file of `Event` is `Path::config()/events.php`.
+
+- Example
+
+```php
+return [
+  // <event-name>::<class-name>::<function-name>
+  'app_end::\app\common\middleware\Handler::runAppEnd'
+];
+```
+
+```php
+namespace app\common\moddleware;
+
+use tpr\server\ServerInterface;
+
+class Handler {
+  public function runAppEnd(ServerInterface $app){
+    // do something in here
+  }
+}
+```
+
 ## Register
 
 - register with class name
@@ -75,13 +100,13 @@ $data = 'some data';
 
 ### CGI
 
-|     event name      |                        params                        |  support version |
-| :-----------------: | :--------------------------------------------------: | ---------------: |
-|      app_begin      |                 (ServerHandler $app)                 |                  |
-|  app_cgi_dispatch   | (string $module, string $controller, string $action) | support on 5.0.4 |
-| app_response_before |                          ()                          |                  |
-| app_response_after  |                   (string $result)                   |                  |
-|       app_end       |                 (ServerHandler $app)                 |                  |
+|     event name      |                        params                        |    support version |
+| :-----------------: | :--------------------------------------------------: | -----------------: |
+|      app_begin      |                 (ServerHandler $app)                 |                    |
+|  app_cgi_dispatch   | (string $module, string $controller, string $action) | supported on 5.0.4 |
+| app_response_before |                          ()                          |                    |
+| app_response_after  |                   (string $result)                   |                    |
+|       app_end       |                 (ServerHandler $app)                 |                    |
 
 ### CLI
 
