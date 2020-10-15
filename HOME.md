@@ -35,10 +35,9 @@ composer require axios/tpr
 - [Middleware](Middleware)
 
 ## Demo projects
-|                                                          Github Repo | Project                       |
-| -------------------------------------------------------------------: | :---------------------------- |
-| [github.com/AxiosCros/tpr-app](https://github.com/AxiosCros/tpr-app) | Example of Simple Application |
-| [github.com/AxiosCros/tpr-cms](https://github.com/AxiosCros/tpr-cms) | Example of CMS application    |
+
+- [Example of Simple Application](https://github.com/AxiosCros/tpr-app)
+- [Example of CMS application](https://github.com/AxiosCros/tpr-cms)
 
 ## License
 
