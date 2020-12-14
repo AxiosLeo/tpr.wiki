@@ -1,4 +1,4 @@
-> The `Middleware` can implemented by `app_cgi_dispatch` Event.
+> The `Middleware` can implemented by using the `app_cgi_dispatch` Event.
 >
 > required TPR >= 5.0.4
 
