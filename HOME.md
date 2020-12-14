@@ -1,15 +1,15 @@
 # TPR framework documentation
 
-> The PHP framework, design for quickly developing CGI&CLI applications.
-
-[![Travis Build Status](https://travis-ci.com/AxiosCros/tpr.svg?branch=master&status=unknown)](https://travis-ci.com/AxiosCros/tpr)
+[![CI Build Status](https://github.com/AxiosCros/tpr/workflows/CI/badge.svg)](https://travis-ci.com/AxiosCros/tpr)
 [![Latest Stable Version](https://poser.pugx.org/axios/tpr/v)](//packagist.org/packages/axios/tpr)
 [![Total Downloads](https://poser.pugx.org/axios/tpr/downloads)](//packagist.org/packages/axios/tpr)
 [![License](https://poser.pugx.org/axios/tpr/license)](//packagist.org/packages/axios/tpr)
 
+> The PHP framework, design for quickly developing CGI&CLI applications.
+
 ## Required
 
-- PHP >= 7.4
+- PHP >= 7.4 ```Support PHP8 on TPR 5.0.8 version```
 
 ## Install
 
