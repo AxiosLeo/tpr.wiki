@@ -57,7 +57,7 @@ composer require axios/tpr-workerman
 ## Supported options
 
 |        option name        |                    intro                    |                         default                         |
-| :-----------------------: | :-----------------------------------------: | :-----------------------------------------------------: |
+|  -----------------------: | :----------------------------------------- | :----------------------------------------------------- |
 |           name            |          the name of application.           |                         `'app'`                         |
 |         namespace         |     the base namespace of application.      |                         `'App'`                         |
 |           lang            |      the name of default language set.      |                        `'zh-cn'`                        |
