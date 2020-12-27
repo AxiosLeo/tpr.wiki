@@ -2,8 +2,6 @@
 
 [![CI Build Status](https://github.com/AxiosCros/tpr/workflows/CI/badge.svg)](https://github.com/AxiosCros/tpr/actions?query=workflow%3ACI)
 [![Latest Stable Version](https://poser.pugx.org/axios/tpr/v)](//packagist.org/packages/axios/tpr)
-[![Total Downloads](https://poser.pugx.org/axios/tpr/downloads)](//packagist.org/packages/axios/tpr)
-[![License](https://poser.pugx.org/axios/tpr/license)](//packagist.org/packages/axios/tpr)
 
 > The PHP framework, design for quickly developing CGI&CLI applications.
 
@@ -41,4 +39,4 @@ composer require axios/tpr
 
 ## License
 
-The TPR framework is open-sourced software licensed under the [Apache license Version 2.0](http://www.apache.org/licenses/LICENSE-2.0).
+The TPR framework is open-sourced software licensed under the [MIT](LICENSE).
