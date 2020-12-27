@@ -7,7 +7,7 @@
 
 ## Required
 
-- PHP >= 7.4 ```Support PHP8 on TPR 5.0.8 version```
+- PHP 7.4 or PHP 8
 
 ## Install
 
