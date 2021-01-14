@@ -8,7 +8,7 @@
 
 ```php
 return [
-  // <event-name>::<class-name>::<function-name>
+  // <event-name>::<class-full-name>::<function-name>
   'app_end::\app\common\middleware\Handler::runAppEnd'
 ];
 ```

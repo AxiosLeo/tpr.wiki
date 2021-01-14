@@ -27,7 +27,7 @@
 use tpr\Container;
 
 // bind with class name
-Container::bind(string $name, string $class_name, ...$params);
+Container::bind(string $name, string $class_name, ...$construct_params);
 
 // bind with object
 Container::bindWithObj(string $name, object $object);
