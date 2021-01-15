@@ -72,9 +72,8 @@ $res = $model["foo"]
 
 ```php
 // use axios/tpr-db for example
-$row =  Db::name('table_name')->where('id', 1)->find();
-$model = new CustomModel();
-$model->unmarshall($row); // unmarshall from data
+$data =  Db::name('table_name')->where('id', 1)->find();
+$model = new CustomModel($data); // unmarshall from some data
 ```
 
 - Validate params of request
